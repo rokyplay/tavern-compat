@@ -1,4 +1,4 @@
-# @airok/tavern-compat
+# tavern-compat
 
 SillyTavern / TavernAI OpenAI-compatible request normalizer.
 
@@ -8,14 +8,16 @@ Anthropic / OpenAI / Gemini / xAI upstreams.
 
 ## Install
 
+Source available at https://github.com/rokyplay/tavern-compat
+
 ```bash
-npm install @airok/tavern-compat
+npm install rokyplay/tavern-compat
 ```
 
 ## Quick Start
 
 ```js
-import { normalizeTavernChatRequest } from "@airok/tavern-compat";
+import { normalizeTavernChatRequest } from "tavern-compat";
 
 const out = normalizeTavernChatRequest(
   { model: "claude-opus-4-7", messages: [...], presence_penalty: 1, min_p: 0.1, temperature: 2, top_k: 40, stream_options: {...} },
