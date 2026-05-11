@@ -8,10 +8,9 @@ Anthropic / OpenAI / Gemini / xAI upstreams.
 
 ## Install
 
-Source available at https://github.com/rokyplay/tavern-compat
-
 ```bash
-npm install rokyplay/tavern-compat
+# GitHub
+git clone https://github.com/rokyplay/tavern-compat.git
 ```
 
 ## Quick Start
